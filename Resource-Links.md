@@ -3,3 +3,6 @@
 * AWS Amplify docs: https://docs.amplify.aws/console/adminui/start/#to-get-started-with-a-new-amplify-app 
 * Using ES6 arrow vs regular functions for React components: https://sebhastian.com/react-arrow-function/ 
 * Designing a portfolio page (ideas): https://www.webfx.com/blog/web-design/portfolio-website-design-guide/ 
+* JSDoc: https://google.github.io/styleguide/jsguide.html#jsdoc-property-comments 
+* Bootstrap layout overview: https://getbootstrap.com/docs/4.1/layout/overview/ 
+* CSS Decorators: https://www.w3schools.com/cssref/css_selectors.asp 
