@@ -7,4 +7,5 @@
 * JSDoc - Google: https://google.github.io/styleguide/jsguide.html#jsdoc-property-comments 
 * JSDoc - TypeScript: https://www.typescriptlang.org/docs/handbook/jsdoc-supported-types.html#param-and-returns 
 * Bootstrap layout overview: https://getbootstrap.com/docs/4.1/layout/overview/ 
-* CSS Decorators: https://www.w3schools.com/cssref/css_selectors.asp 
+* CSS Decorators: https://www.w3schools.com/cssref/css_selectors.asp  
+* Dev Docs: https://devdocs.io/
